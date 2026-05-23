@@ -1,0 +1,30 @@
+:root {
+    --accent: #3273d2;
+    --on-accent: white;
+    --background-color: #fafafa;
+    --font-color: #111;
+    --header-background-color: #eeea;
+    --header-font-color: var(--font-color);
+    --aside-background-color: #fffc;
+    --aside-font-color: var(--font-color);
+    --footer-background-color: #fff0;
+    --footer-font-color: #444;
+    --card-background-color: #fff;
+    --card-font-color: #111;
+    --disabled-button-font-color: #888;
+}
+
+@media(prefers-color-scheme: dark) {
+    :root {
+        --background-color: #1a1a1a;
+        --font-color: #fff;
+        --header-background-color: #151515aa;
+        --header-font-color: var(--font-color);
+        --aside-background-color: #151515ca;
+        --aside-font-color: var(--font-color);
+        --footer-background-color: #0000;
+        --footer-font-color: #ccc;
+        --card-background-color: #111;
+        --card-font-color: #eee;
+    }
+}

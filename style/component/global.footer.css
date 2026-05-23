@@ -1,0 +1,7 @@
+#global-footer {
+    margin-top: auto;
+    background-color: var(--footer-background-color);
+    color: var(--footer-font-color);
+    text-align: center;
+    font-size: .75rem;
+}

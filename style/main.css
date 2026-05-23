@@ -1,0 +1,38 @@
+@import url('./color/default.css');
+@import url('./component/global.header.css');
+@import url('./component/global.main.css');
+@import url('./component/global.footer.css');
+@import url('./component/global.aside.css');
+@import url('./component/card.css');
+@import url('./component/button.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    position: relative;
+}
+
+html {
+    font-size: 18px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 1rem;
+    background: var(--background-color);
+    color: var(--font-color);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    /* layout */
+    overflow: hidden;
+    width: 100dvw;
+    height: 100dvh;
+    display: grid;
+    grid-template-areas:
+        "aside header"
+        "aside main";
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto 1fr;
+}

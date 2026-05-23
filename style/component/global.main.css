@@ -1,0 +1,31 @@
+#global-main {
+    grid-area: main;
+    background-color: var(--background-color);
+    color: var(--font-color);
+    display: flex;
+    flex-direction: column;
+    margin-left: -30dvw;
+    transition: margin-left .25s ease-in-out;
+    overflow: auto;
+
+    body[data-sidebar-toggle='open']>& {
+        margin-left: 0;
+    }
+}
+
+.main-content>h1,
+.main-content>h2 {
+    margin: 1.25rem 1rem;
+}
+
+@media (max-width: 800px) {
+    #global-main {
+        margin-left: -70dvw;
+        transition: filter .25s ease-in-out, margin-left .25s ease-in-out;
+    }
+
+    body[data-sidebar-toggle='open']>#global-main {
+        filter: brightness(0.5);
+        margin-left: -70dvw;
+    }
+}
